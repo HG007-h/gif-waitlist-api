@@ -1,0 +1,12 @@
+{
+  "name": "gif-waitlist-api",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "resend": "^3.0.0"
+  }
+}
